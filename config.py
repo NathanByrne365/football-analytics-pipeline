@@ -15,7 +15,7 @@ COMPETITION = "PL"
 
 # Seasons to extract (the API uses the start year of the season)
 # e.g. 2024 = the 2024-25 season
-SEASONS = [2021, 2022, 2023, 2024]
+SEASONS = [2023, 2024]
 
 # File paths
 RAW_DIR = "data/raw"
