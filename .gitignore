@@ -3,6 +3,12 @@ data/raw/
 data/curated/
 data/*.db
 
+# Power BI files (binary, too large for git)
+*.pbix
+
+# Pipeline log files
+pipeline_*.log
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
